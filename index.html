@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aside — Know what to set aside for taxes</title>
-  <meta name="description" content="Aside tells 1099 gig drivers exactly what to set aside for quarterly taxes — and reminds you before every deadline. Join the waitlist; first 50 founding members lock in $9.99/quarter for life." />
+  <title>Aside: know what to set aside for taxes</title>
+  <meta name="description" content="Aside tells 1099 gig drivers exactly what to set aside for quarterly taxes, with a reminder before every deadline. Free to start. Estimates, not tax advice." />
   <!-- Social sharing preview (host: aside-waitlist.netlify.app). If you move to a
        custom domain, update the three absolute URLs (og:url, og:image, twitter:image). -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aside-waitlist.netlify.app/" />
-  <meta property="og:title" content="Aside — Know what to set aside for taxes" />
-  <meta property="og:description" content="Exactly what to set aside for quarterly taxes, plus deadline reminders. First 50 founding members lock in $9.99/quarter for life." />
+  <meta property="og:title" content="Aside: know what to set aside for taxes" />
+  <meta property="og:description" content="Exactly what to set aside for quarterly taxes, plus deadline reminders. Free to start." />
   <meta property="og:image" content="https://aside-waitlist.netlify.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Aside — Know what to set aside for taxes" />
-  <meta name="twitter:description" content="Exactly what to set aside for quarterly taxes, plus deadline reminders. First 50 founding members lock in $9.99/quarter for life." />
+  <meta name="twitter:title" content="Aside: know what to set aside for taxes" />
+  <meta name="twitter:description" content="Exactly what to set aside for quarterly taxes, plus deadline reminders. Free to start." />
   <meta name="twitter:image" content="https://aside-waitlist.netlify.app/og-image.png" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta name="theme-color" content="#08402F" />
+  <meta name="apple-itunes-app" content="app-id=6824761218" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
@@ -77,8 +78,8 @@
       padding:56px 52px 0; display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:end;
     }
     .hero-copy{padding-bottom:56px; align-self:center;}
-    .founding{display:inline-block; max-width:100%; line-height:1.45; background:rgba(78,220,166,.12); border:1px solid rgba(78,220,166,.45); border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:500; margin-bottom:20px;}
-    .founding b{font-weight:700; color:var(--mint);}
+    .newpill{display:inline-block; max-width:100%; line-height:1.45; background:rgba(78,220,166,.12); border:1px solid rgba(78,220,166,.45); border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:500; margin-bottom:20px;}
+    .newpill b{font-weight:700; color:var(--mint);}
     .hero h1{font-size:clamp(34px,5.2vw,56px); line-height:1.02; font-weight:700; letter-spacing:-.03em; text-wrap:balance;}
     .hero h1 em{font-style:normal; color:var(--mint);}
     .hero .sub{color:var(--hero-muted); font-size:clamp(16px,1.9vw,19px); margin-top:18px; max-width:38ch;}
@@ -170,6 +171,21 @@
     .cta .trust{justify-content:center;}
     .cta .ok{margin-left:auto; margin-right:auto;}
 
+    /* store buttons */
+    .stores{display:flex; gap:10px; flex-wrap:wrap; margin-top:28px;}
+    .store{display:inline-flex; align-items:center; gap:10px; text-decoration:none; border-radius:12px; padding:10px 18px 10px 14px;
+      background:#0B0F0D; color:#fff; border:1px solid rgba(255,255,255,.28); min-height:52px; transition:transform .12s ease, filter .12s ease;}
+    .store:hover{filter:brightness(1.15);} .store:active{transform:scale(.98);}
+    .store:focus-visible{outline:3px solid var(--mint); outline-offset:2px;}
+    .store svg{flex:none;}
+    .store small{display:block; font-size:11px; line-height:1.1; opacity:.85; font-weight:500;}
+    .store b{display:block; font-size:18px; line-height:1.15; font-weight:600; letter-spacing:-.01em;}
+    .stores.center{justify-content:center;}
+    .droid{margin-top:18px; max-width:460px;}
+    .droid p{font-size:14.5px; color:var(--hero-muted); margin-bottom:8px;}
+    .droid form.signup{margin-top:0;}
+    .calcget{margin-top:18px;}
+    .calcget .store{background:var(--pine); border-color:var(--pine);}
     .calclink{display:inline-block; margin-top:18px; color:var(--mint); font-weight:600; font-size:15px; text-decoration:none; border-bottom:1px dashed rgba(78,220,166,.5);}
     #calc{padding:56px 0 24px;}
     .calc{display:grid; grid-template-columns:1fr 1fr; gap:36px; background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:36px; box-shadow:var(--shadow);}
@@ -227,12 +243,12 @@
   </style>
 </head>
 <body>
-  <h2 class="sr">Aside is a waitlist landing page for an app that tells 1099 gig drivers how much to set aside for quarterly taxes. Join the waitlist and complete a short survey to become one of 50 founding members.</h2>
+  <h2 class="sr">Aside is an app that tells 1099 gig drivers how much to set aside for quarterly taxes. Download it free.</h2>
 
   <header class="shell">
     <div class="bar">
       <a class="brand" href="#"><img src="logo.png" alt="" width="40" height="40" />Aside</a>
-      <span class="soon" id="launchLabel">Launching soon</span>
+      <span class="soon" id="launchLabel">Now on iPhone</span>
     </div>
   </header>
 
@@ -240,25 +256,32 @@
     <div class="shell">
       <div class="hero">
         <div class="hero-copy">
-          <div class="founding" id="foundingPill">🔑 First 50 founding members lock in&nbsp;<b>$9.99/quarter for life</b></div>
+          <div class="newpill">New · <b>Free to start</b>, 7-day free trial on Pro</div>
           <h1>Never get blindsided by a <em>tax bill</em> again.</h1>
           <p class="sub">Aside turns your trips, miles, and expenses into one number: exactly what to set aside for quarterly taxes. Plus a reminder before every deadline.</p>
 
-          <form class="signup" id="form1" action="https://formspree.io/f/xbdnqoyy" method="POST" novalidate>
-            <input type="email" data-clarity-mask="true" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email" />
-            <input type="hidden" name="type" value="waitlist" />
-            <input type="hidden" name="_subject" value="New Aside waitlist signup" />
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" /><input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" /><input type="hidden" name="utm_content" />
-            <button type="submit" class="btn mint">Join the waitlist</button>
-          </form>
-          <p class="ferr" id="err1" role="alert" aria-live="polite"></p>
+          <div class="stores">
+            <a class="store" data-store="apple" href="https://apps.apple.com/app/id6824761218"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.33-3.55zM14.17 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+            <a class="store" data-store="play" href="https://play.google.com/store/apps/details?id=com.norrislabs.aside" hidden><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1.2 12.4 12 1 22.8c-.3-.2-.5-.6-.5-1.1V2.3c0-.5.2-.9.5-1.1z" fill="#4EDCA6"/><path d="m16.2 8.3-3.8 3.7L1 1.2c.3-.2.8-.2 1.3.1l13.9 7z" fill="#F0B54A"/><path d="m16.2 15.7-13.9 7c-.5.3-1 .3-1.3.1L12.4 12l3.8 3.7z" fill="#FF7A66"/><path d="M20.4 12c0 .6-.3 1.1-.9 1.4l-3.3 2.3-3.8-3.7 3.8-3.7 3.3 2.3c.6.3.9.8.9 1.4z" fill="#7FB6FF"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+          </div>
+          <div class="droid" id="droid1">
+            <p>On Android? Aside is almost on Google Play. Get one email when it's there.</p>
+            <form class="signup" id="form1" action="https://formspree.io/f/xbdnqoyy" method="POST" novalidate>
+              <input type="email" data-clarity-mask="true" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email" />
+              <input type="hidden" name="type" value="android-waitlist" />
+              <input type="hidden" name="_subject" value="Aside: notify me when it's on Google Play" />
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" /><input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" /><input type="hidden" name="utm_content" />
+              <button type="submit" class="btn mint">Notify me</button>
+            </form>
+            <p class="ferr" id="err1" role="alert" aria-live="polite"></p>
+            <div class="ok" id="ok1" role="status">Got it. We'll email you once, the day Aside is on Google Play. 🌿</div>
+          </div>
           <ul class="trust">
             <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#4EDCA6" opacity=".22"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#4EDCA6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Free to start</li>
-            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#4EDCA6" opacity=".22"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#4EDCA6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>No card needed</li>
-            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#4EDCA6" opacity=".22"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#4EDCA6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>No spam</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#4EDCA6" opacity=".22"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#4EDCA6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Your data, exportable</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#4EDCA6" opacity=".22"/><path d="M4.5 8.2l2.2 2.2 4.8-4.8" stroke="#4EDCA6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Estimates, not tax advice</li>
           </ul>
-          <div class="ok" id="ok1" role="status">You're on the list. 🌿 One quick step to claim a founding spot ↓</div>
-          <a class="calclink" href="#calc">Not sure what to save? Get a rough number now ↓</a>
+          <a class="calclink" href="#calc">Not sure what to save? Try the calculator ↓</a>
         </div>
 
         <div class="device">
@@ -285,7 +308,7 @@
           <div>
             <p class="eyebrow">Set-aside calculator</p>
             <h2 class="h2">What should you set aside this week?</h2>
-            <p class="calcsub">A rough number in 10 seconds. The app does this automatically from your real trips.</p>
+            <p class="calcsub">A rough number in 10 seconds. The app does it automatically from your real trips.</p>
             <div class="fields">
               <label>Gig earnings this week
                 <span class="money"><input id="cEarn" type="number" inputmode="decimal" min="0" step="1" placeholder="900" /></span>
@@ -312,100 +335,14 @@
               <div><dt>Self-employment tax</dt><dd id="cSE"></dd></div>
               <div><dt>Income tax</dt><dd id="cIT"></dd></div>
             </dl>
-            <form class="signup calcform" id="form3" action="https://formspree.io/f/xbdnqoyy" method="POST" novalidate>
-              <input type="email" data-clarity-mask="true" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email" />
-              <input type="hidden" name="type" value="waitlist" />
-              <input type="hidden" name="source" value="calculator" />
-              <input type="hidden" name="calc_weekly_estimate" id="cHidden" />
-              <input type="hidden" name="_subject" value="New Aside waitlist signup (calculator)" />
-              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" /><input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" /><input type="hidden" name="utm_content" />
-              <button type="submit" class="btn">Remind me before <span class="nextdue">the deadline</span></button>
-            </form>
-            <p class="ferr" id="err3" role="alert" aria-live="polite"></p>
-            <div class="ok" id="ok3" role="status">Done. We'll remind you before <span class="nextdue">the deadline</span>. 🌿 Want the founding price too? ↓</div>
+            <div class="calcget"><div class="stores">
+            <a class="store" data-store="apple" href="https://apps.apple.com/app/id6824761218"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.33-3.55zM14.17 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+            <a class="store" data-store="play" href="https://play.google.com/store/apps/details?id=com.norrislabs.aside" hidden><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1.2 12.4 12 1 22.8c-.3-.2-.5-.6-.5-1.1V2.3c0-.5.2-.9.5-1.1z" fill="#4EDCA6"/><path d="m16.2 8.3-3.8 3.7L1 1.2c.3-.2.8-.2 1.3.1l13.9 7z" fill="#F0B54A"/><path d="m16.2 15.7-13.9 7c-.5.3-1 .3-1.3.1L12.4 12l3.8 3.7z" fill="#FF7A66"/><path d="M20.4 12c0 .6-.3 1.1-.9 1.4l-3.3 2.3-3.8-3.7 3.8-3.7 3.3 2.3c.6.3.9.8.9 1.4z" fill="#7FB6FF"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+          </div></div>
+            <p class="fine" style="margin-top:10px">The app tracks this for you from your real trips and reminds you before <span class="nextdue">the deadline</span>.</p>
             <p class="fine">Rough, conservative estimate: it ignores the standard deduction, credits, and other household income, so your real number may be lower. Uses the IRS standard mileage rate (<span id="cRate">76¢</span>/mile). Not tax advice.</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Founding-member survey: revealed after an email is submitted. -->
-    <section class="survey-wrap" id="survey" hidden>
-      <div class="shell">
-        <p class="eyebrow">Founding members · first 50 only</p>
-        <h2 class="h2">Answer 6 quick questions — lock in $9.99/quarter for life.</h2>
-        <p class="surveysub">Two minutes. Your answers shape what we build, and they secure your founding price ($9.99/quarter, vs. $14.99 standard) for as long as you stay subscribed. Limited to the first 50 drivers.</p>
-        <span class="spots">🔑 Only 50 founding spots</span>
-
-        <form class="survey" id="surveyForm" action="https://formspree.io/f/xbdnqoyy" method="POST">
-          <input type="hidden" name="type" value="founding-survey" />
-          <input type="hidden" name="_subject" value="Aside — founding-member survey" />
-          <input type="hidden" name="email" id="surveyEmail" />
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" /><input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" /><input type="hidden" name="utm_content" />
-
-          <fieldset>
-            <legend>1. Which apps do you drive for?</legend>
-            <div class="opts">
-              <label class="opt"><input type="checkbox" name="apps" value="Uber"> Uber</label>
-              <label class="opt"><input type="checkbox" name="apps" value="Lyft"> Lyft</label>
-              <label class="opt"><input type="checkbox" name="apps" value="DoorDash"> DoorDash</label>
-              <label class="opt"><input type="checkbox" name="apps" value="Instacart"> Instacart</label>
-              <label class="opt"><input type="checkbox" name="apps" value="Amazon Flex"> Amazon Flex</label>
-              <label class="opt"><input type="checkbox" name="apps" value="Other"> Other</label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>2. How much of your income is gig work?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="income_share" value="Some"> Some</label>
-              <label class="opt"><input type="radio" name="income_share" value="About half"> About half</label>
-              <label class="opt"><input type="radio" name="income_share" value="Most"> Most</label>
-              <label class="opt"><input type="radio" name="income_share" value="All of it"> All of it</label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>3. Last tax season, were you surprised by your tax bill?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="surprised" value="Yes — a lot"> Yes — a lot</label>
-              <label class="opt"><input type="radio" name="surprised" value="A little"> A little</label>
-              <label class="opt"><input type="radio" name="surprised" value="No"> No</label>
-              <label class="opt"><input type="radio" name="surprised" value="Haven't filed as a driver yet"> Haven't filed as a driver yet</label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>4. How do you set money aside for taxes today?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="set_aside_today" value="Nothing yet"> Nothing yet</label>
-              <label class="opt"><input type="radio" name="set_aside_today" value="I just guess"> I just guess</label>
-              <label class="opt"><input type="radio" name="set_aside_today" value="A fixed %"> A fixed %</label>
-              <label class="opt"><input type="radio" name="set_aside_today" value="A separate savings account"> A separate savings account</label>
-              <label class="opt"><input type="radio" name="set_aside_today" value="An app"> An app</label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>5. What do you use now for taxes or mileage?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="uses_now" value="Nothing"> Nothing</label>
-              <label class="opt"><input type="radio" name="uses_now" value="A spreadsheet"> A spreadsheet</label>
-              <label class="opt"><input type="radio" name="uses_now" value="Everlance / Stride / Hurdlr"> Everlance / Stride / Hurdlr</label>
-              <label class="opt"><input type="radio" name="uses_now" value="QuickBooks"> QuickBooks</label>
-              <label class="opt"><input type="radio" name="uses_now" value="A CPA / tax preparer"> A CPA / tax preparer</label>
-              <label class="opt"><input type="radio" name="uses_now" value="Other"> Other</label>
-            </div>
-          </fieldset>
-
-          <div>
-            <label class="qlabel" for="must_have">6. What would make Aside a must-have for you?</label>
-            <textarea id="must_have" name="must_have" rows="3" placeholder="The one thing that would make you actually pay for it…"></textarea>
-          </div>
-
-          <button type="submit" class="btn">Lock in my founding price 🔑</button>
-        </form>
-        <div class="ok" id="surveyDone" role="status">You're in — founding spot reserved (pending launch). We'll email your $9.99/quarter code before we go live. 🌿🔑</div>
       </div>
     </section>
 
@@ -447,8 +384,8 @@
         <div class="letter">
           <p class="lh">A note from the founder</p>
           <p>Hey — I'm Landon.</p>
-          <p>I'm building Aside because gig apps hold back $0 for taxes, and guessing what to save is stressful.</p>
-          <p>The first 50 founding members lock in $9.99/quarter — for life.</p>
+          <p>I built Aside because gig apps hold back $0 for taxes, and guessing what to save is stressful.</p>
+          <p>It's free to start. Pro adds deadline reminders and CSV import, with a 7-day free trial.</p>
           <p class="sig">— Landon, founder</p>
         </div>
         <div>
@@ -467,16 +404,11 @@
       <div class="cta">
         <img src="logo.png" alt="" width="64" height="64" />
         <h2>Get your set-aside number before the next deadline.</h2>
-        <form class="signup" id="form2" action="https://formspree.io/f/xbdnqoyy" method="POST" novalidate>
-          <input type="email" data-clarity-mask="true" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email" />
-          <input type="hidden" name="type" value="waitlist" />
-          <input type="hidden" name="_subject" value="New Aside waitlist signup" />
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" /><input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" /><input type="hidden" name="utm_content" />
-          <button type="submit" class="btn mint">Join the waitlist</button>
-        </form>
-        <p class="ferr" id="err2" role="alert" aria-live="polite"></p>
-        <ul class="trust"><li>Founding spots (first 50) lock in $9.99/quarter for life</li><li>No spam</li></ul>
-        <div class="ok" id="ok2" role="status">You're on the list. 🌿 Scroll up to claim a founding spot ↑</div>
+        <div class="stores center">
+            <a class="store" data-store="apple" href="https://apps.apple.com/app/id6824761218"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.33-3.55zM14.17 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+            <a class="store" data-store="play" href="https://play.google.com/store/apps/details?id=com.norrislabs.aside" hidden><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1.2 12.4 12 1 22.8c-.3-.2-.5-.6-.5-1.1V2.3c0-.5.2-.9.5-1.1z" fill="#4EDCA6"/><path d="m16.2 8.3-3.8 3.7L1 1.2c.3-.2.8-.2 1.3.1l13.9 7z" fill="#F0B54A"/><path d="m16.2 15.7-13.9 7c-.5.3-1 .3-1.3.1L12.4 12l3.8 3.7z" fill="#FF7A66"/><path d="M20.4 12c0 .6-.3 1.1-.9 1.4l-3.3 2.3-3.8-3.7 3.8-3.7 3.3 2.3c.6.3.9.8.9 1.4z" fill="#7FB6FF"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+          </div>
+        <ul class="trust"><li>Free to start</li><li>Pro: $14.99 a quarter or $49.99 a year, 7-day free trial</li></ul>
       </div>
     </div>
   </main>
@@ -484,21 +416,18 @@
   <footer>
     <div class="shell">
       <div class="row">
-        <p class="discl"><strong>Aside provides estimates, not tax advice.</strong> Figures shown are illustrative and are not a guaranteed or filing-ready amount. Confirm your taxes with a qualified professional. Founding price is redeemable at launch and applies for as long as the subscription stays active; limited to the first 50 survey-completing members.</p>
+        <p class="discl"><strong>Aside provides estimates, not tax advice.</strong> Figures shown are illustrative and are not a guaranteed or filing-ready amount. Confirm your taxes with a qualified professional.</p>
         <p class="by"><img src="logo.png" alt="" width="22" height="22" />Aside is a product of Norris Labs, LLC</p>
       </div>
+      <p class="legal"><a href="https://aside.norrisresearchlabs.com/terms" style="color:inherit">Terms</a> · <a href="https://aside.norrisresearchlabs.com/privacy" style="color:inherit">Privacy</a> · <a href="mailto:support@norrisresearchlabs.com" style="color:inherit">support@norrisresearchlabs.com</a></p>
       <p class="legal">Not affiliated with or endorsed by Uber, Lyft, DoorDash, Instacart, or Amazon Flex. © <span id="yr">2026</span> Norris Labs, LLC. All rights reserved.<span id="pixelNote" hidden> This page uses a Meta pixel to measure our ads.</span><span id="tiktokNote" hidden> This page uses the TikTok pixel to measure our ads.</span><span id="clarityNote" hidden> We use Microsoft Clarity to see how visitors use this page (anonymised; email fields are never recorded).</span></p>
     </div>
   </footer>
 
   <!--
-    WAITLIST + FOUNDING SURVEY — connected to Formspree (form xbdnqoyy).
-    Flow: email forms post type=waitlist; the survey posts type=founding-survey with
-    the email carried over. Distinguish them by the "type" field in your dashboard.
-    Cap: close the founding offer once you see 50 founding-survey submissions —
-    swap the hero badge / survey headline to "Founding spots filled." (A static page
-    can't count live without a backend.)
-    Formspree free tier is ~50 submissions/mo; each founder = 2 (email + survey).
+    LIVE PAGE (Dec 2026): store buttons. Android visitors get a one-time "notify me" email
+    (Formspree xbdnqoyy, type=android-waitlist) until CONFIG.PLAY_LIVE is true; then every
+    Play button shows and the Android form hides.
   -->
   <script>
     // ---- Page settings: edit these, then redeploy ------------------------------------
@@ -506,10 +435,9 @@
       META_PIXEL_ID: '1429476512622229',                    // Meta Events Manager → your pixel's ID (digits). Empty = no pixel.
       TIKTOK_PIXEL_ID: 'DAVHVV3C77UF3I06JDSG',  // TikTok Events Manager → "Aside – Waitlist Site". Empty = off.
       CLARITY_ID: 'yr7ymp03rc',                       // Microsoft Clarity → Settings → Setup → project ID. Empty = off.
-      LAUNCH_LABEL: 'Launching November 2026',
-      FOUNDING_CLAIMED: 0,                  // update from Formspree (founding-survey count)
-      FOUNDING_TOTAL: 50,
-      SHOW_COUNT_FROM: 5,                   // hide the count until it's worth showing
+      PLAY_LIVE: false,                      // true once Google Play shows Aside: shows Play buttons, hides the Android email form
+      LABEL_IOS_ONLY: 'Now on iPhone',
+      LABEL_BOTH: 'Now on iPhone & Android',
       // IRS standard mileage rate, date-aware (2026 had a mid-year change). Add new rows; never edit old ones.
       MILEAGE_RATES: [{from:'2026-01-01', rate:0.725}, {from:'2026-07-01', rate:0.76}]
     };
@@ -566,16 +494,39 @@
         cevent('layout_calc_first');
       })();
 
-      var ll=document.getElementById('launchLabel'); if (ll && CONFIG.LAUNCH_LABEL) ll.textContent=CONFIG.LAUNCH_LABEL;
-      if (CONFIG.FOUNDING_CLAIMED >= CONFIG.SHOW_COUNT_FROM) {
-        var left = Math.max(0, CONFIG.FOUNDING_TOTAL - CONFIG.FOUNDING_CLAIMED);
-        document.getElementById('foundingPill').innerHTML = left > 0
-          ? '🔑 ' + CONFIG.FOUNDING_CLAIMED + ' of ' + CONFIG.FOUNDING_TOTAL + ' founding spots claimed · <b>$9.99/quarter for life</b>'
-          : '🔑 Founding spots are full. Join the waitlist for launch.';
-      }
+      // Store buttons: show Play once it's live; put the visitor's own store first.
+      (function(){
+        var ua=navigator.userAgent||'', isAndroid=/Android/i.test(ua), isIOS=/iPhone|iPad|iPod/i.test(ua);
+        var ll=document.getElementById('launchLabel'); if (ll) ll.textContent = CONFIG.PLAY_LIVE ? CONFIG.LABEL_BOTH : CONFIG.LABEL_IOS_ONLY;
+        var q=new URLSearchParams(location.search), utm=[];
+        q.forEach(function(v,k){ if (k.indexOf('utm_')===0 && v) utm.push(k+'='+v); });
+        document.querySelectorAll('.store').forEach(function(a){
+          var kind=a.getAttribute('data-store');
+          if (kind==='play') {
+            a.hidden = !CONFIG.PLAY_LIVE;
+            if (utm.length) a.href += '&referrer=' + encodeURIComponent(utm.join('&'));   // shows in Play Console → Acquisition
+            if (isAndroid && CONFIG.PLAY_LIVE) a.parentNode.insertBefore(a, a.parentNode.firstChild);
+          } else if (kind==='apple' && isAndroid && !CONFIG.PLAY_LIVE) {
+            a.hidden = true;                       // Android phone, Play not live yet: the notify form is the action
+          }
+          a.addEventListener('click', function(){
+            track('trackCustom','StoreClick',{store:kind}); cevent('store_click_'+kind); ttrack('ClickButton',{content_name:'store_'+kind});
+          });
+        });
+        var droid=document.getElementById('droid1');
+        if (droid) droid.hidden = CONFIG.PLAY_LIVE || isIOS;
+        // Android before Play is live: the lower button rows would be empty, so point them at the notify form.
+        if (isAndroid && !CONFIG.PLAY_LIVE) {
+          document.querySelectorAll('.stores').forEach(function(row){
+            if (row.closest('.hero')) return;
+            var b=document.createElement('a'); b.className='btn mint'; b.href='#droid1'; b.textContent='Get an email when it\u2019s on Google Play';
+            b.style.whiteSpace='normal'; row.appendChild(b);
+          });
+        }
+      })();
 
       // Carry UTM params from the ad link into every form, so each Formspree
-      // submission is stamped with the source (facebook / paid_social / founding …).
+      // submission is stamped with the source (facebook / paid_social / launch …).
       new URLSearchParams(window.location.search).forEach(function(v, k){
         if (k.indexOf('utm_') !== 0 || !v) return;
         document.querySelectorAll('input[name="' + k + '"]').forEach(function(el){ el.value = v; });
@@ -629,12 +580,6 @@
       })();
 
       function fail(ok){ ok.textContent='Something went wrong — please try again.'; ok.classList.add('show'); }
-      function revealSurvey(){
-        var s=document.getElementById('survey'); if(!s) return;
-        if(s.hasAttribute('hidden')) s.removeAttribute('hidden');
-        var se=document.getElementById('surveyEmail'); if(se && lastEmail) se.value=lastEmail;
-        s.scrollIntoView({behavior:'smooth', block:'start'});
-      }
       function post(f){ return fetch(f.getAttribute('action'),{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}); }
       var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
       function wireEmail(formId, okId){
@@ -654,11 +599,11 @@
         f.addEventListener('submit', function(e){
           e.preventDefault();
           var v=input.value.trim(); input.value=v;
-          if(!v){ showErr('Enter your email to join the waitlist.', 'empty'); return; }
+          if(!v){ showErr('Enter your email and we\'ll let you know.', 'empty'); return; }
           if(!EMAIL_RE.test(v)){ showErr('That email doesn’t look right. Check for a typo?', 'invalid'); return; }
           lastEmail=v;
           var action=f.getAttribute('action')||'';
-          var done=function(){ f.style.display='none'; if(err) err.classList.remove('show'); ok.classList.add('show'); track('track','Lead',{content_name:formId}); cevent('waitlist_signup_'+formId); ttrack('SubmitForm', {content_name: formId}); revealSurvey(); };
+          var done=function(){ f.style.display='none'; if(err) err.classList.remove('show'); ok.classList.add('show'); track('track','Lead',{content_name:formId==='form1'?'android_waitlist':formId}); cevent('waitlist_signup_'+formId); ttrack('SubmitForm', {content_name: formId}); };
           var reset=function(){ btn.disabled=false; btn.innerHTML=label; };
           if(!action || action.indexOf('YOUR_FORM_ID')!==-1){ done(); return; }
           btn.disabled=true; btn.textContent='Sending…';
@@ -666,18 +611,7 @@
                  .catch(function(){ reset(); fail(ok); });
         });
       }
-      function wireSurvey(){
-        var f=document.getElementById('surveyForm'), ok=document.getElementById('surveyDone');
-        if(!f) return;
-        f.addEventListener('submit', function(e){
-          e.preventDefault();
-          var done=function(){ f.style.display='none'; ok.classList.add('show'); track('track','CompleteRegistration'); cevent('survey_complete'); ttrack('CompleteRegistration'); ok.scrollIntoView({behavior:'smooth',block:'center'}); };
-          var action=f.getAttribute('action')||'';
-          if(!action || action.indexOf('YOUR_FORM_ID')!==-1){ done(); return; }
-          post(f).then(function(res){ res.ok?done():fail(ok); }).catch(function(){ fail(ok); });
-        });
-      }
-      wireEmail('form1','ok1'); wireEmail('form2','ok2'); wireEmail('form3','ok3'); wireSurvey();
+      wireEmail('form1','ok1');
       document.querySelectorAll('input[type=email]').forEach(function(el){
         el.addEventListener('focus', function(){ cevent('email_focus'); }, {once:true});
       });
