@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Get Aside: know what to set aside for taxes</title>
+<meta name="description" content="Aside tells 1099 gig drivers what to set aside for quarterly taxes, with a reminder before every deadline. Free to start. Estimates, not tax advice." />
+<link rel="canonical" href="https://aside-waitlist.netlify.app/get" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#08402F" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://aside-waitlist.netlify.app/get" />
+<meta property="og:title" content="Aside: know what to set aside for taxes" />
+<meta property="og:description" content="What to set aside for quarterly taxes, plus deadline reminders. Free to start." />
+<meta property="og:image" content="https://aside-waitlist.netlify.app/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px;background:#08402F;color:#fff;text-align:center;line-height:1.5;font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:420px}
+img{border-radius:22px}
+h1{font-size:28px;line-height:1.2;margin:18px 0 8px}
+p{margin:8px 0}
+.stores{display:flex;flex-direction:column;gap:12px;margin:24px 0 16px}
+.stores a{display:block;padding:15px 20px;border-radius:12px;background:#4EDCA6;color:#08402F;font-weight:700;font-size:17px;text-decoration:none}
+.stores a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{font-size:14px;opacity:.85}
+.small a{color:#fff}
+#msg{min-height:1.5em}
+</style>
+</head>
+<body>
+<main>
+  <img src="/apple-touch-icon.png" width="96" height="96" alt="" />
+  <h1>Know what to set aside for taxes</h1>
+  <p>For 1099 gig drivers. Free to start.</p>
+  <p id="msg" role="status"></p>
+  <div class="stores">
+    <a id="ios" href="https://apps.apple.com/app/id6824761218">Get it on the App Store</a>
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.norrislabs.aside">Get it on Google Play</a>
+  </div>
+  <p class="small">Estimates, not tax advice. <a href="/">More about Aside</a></p>
+</main>
+<script>
+// Smart link: iPhone/iPad -> App Store, Android -> Google Play, computers -> the landing page.
+// UTM tags reach Play as the install referrer (Play Console -> Acquisition). Apple ignores them.
+// Add ?stay=1 to see this page without being redirected.
+(function(){
+  var ios = document.getElementById('ios'), android = document.getElementById('android');
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = !isAndroid && (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+  var q = new URLSearchParams(location.search), utm = [];
+  q.forEach(function(v, k){ if (k.indexOf('utm_') === 0 && v) utm.push(k + '=' + v); });
+  if (utm.length) android.href += '&referrer=' + encodeURIComponent(utm.join('&'));
+  if (isAndroid) ios.parentNode.insertBefore(android, ios);
+  if (q.get('stay') === '1') return;
+  if (isIOS || isAndroid) {
+    document.getElementById('msg').textContent = 'Opening ' + (isIOS ? 'the App Store' : 'Google Play') + '…';
+    location.replace(isIOS ? ios.href : android.href);
+  } else {
+    location.replace('/' + location.search);
+  }
+})();
+</script>
+</body>
+</html>
