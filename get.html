@@ -39,14 +39,15 @@ p{margin:8px 0}
   <p>For 1099 gig drivers. Free to start.</p>
   <p id="msg" role="status"></p>
   <div class="stores">
-    <a id="ios" href="https://apps.apple.com/app/id6824761218">Get it on the App Store</a>
+    <a id="ios" href="https://apps.apple.com/app/apple-store/id6824761218?pt=129635642&amp;ct=get-link&amp;mt=8">Get it on the App Store</a>
     <a id="android" href="https://play.google.com/store/apps/details?id=com.norrislabs.aside">Get it on Google Play</a>
   </div>
   <p class="small">Estimates, not tax advice. <a href="/">More about Aside</a></p>
 </main>
 <script>
 // Smart link: iPhone/iPad -> App Store, Android -> Google Play, computers -> the landing page.
-// UTM tags reach Play as the install referrer (Play Console -> Acquisition). Apple ignores them.
+// UTM tags reach Play as the install referrer (Play Console -> Acquisition). Apple ignores them,
+// so source + campaign also become Apple's campaign name (App Store Connect -> Analytics -> Campaigns).
 // Add ?stay=1 to see this page without being redirected.
 (function(){
   var ios = document.getElementById('ios'), android = document.getElementById('android');
@@ -56,6 +57,8 @@ p{margin:8px 0}
   var q = new URLSearchParams(location.search), utm = [];
   q.forEach(function(v, k){ if (k.indexOf('utm_') === 0 && v) utm.push(k + '=' + v); });
   if (utm.length) android.href += '&referrer=' + encodeURIComponent(utm.join('&'));
+  var ct = [q.get('utm_source'), q.get('utm_campaign')].filter(Boolean).join('-').replace(/[^\w-]+/g, '-').slice(0, 30);
+  if (ct) ios.href = ios.href.replace('ct=get-link', 'ct=' + ct);
   if (isAndroid) ios.parentNode.insertBefore(android, ios);
   if (q.get('stay') === '1') return;
   if (isIOS || isAndroid) {
